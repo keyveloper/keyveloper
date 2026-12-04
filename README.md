@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [[cloud] 클라우드 엔지니어 관점으로 기존 프로젝트 재해석하기](https://blog.naver.com/jword_/224504185082?fromRss=true&trackingCode=rss) - Dec 4, 2026
+- [[cloud] 클라우드 엔지니어가 해결하는 문제들](https://blog.naver.com/jword_/224504111871?fromRss=true&trackingCode=rss) - Dec 4, 2026
 - [프로토콜&lpar;1&rpar; FTP, 이메일 프로토콜, ICMP](https://blog.naver.com/jword_/224503072995?fromRss=true&trackingCode=rss) - Dec 3, 2026
 - [TCP와 UDP](https://blog.naver.com/jword_/224502942727?fromRss=true&trackingCode=rss) - Dec 3, 2026
-- [OSI 7계층 정의 및 장비들](https://blog.naver.com/jword_/224502880262?fromRss=true&trackingCode=rss) - Dec 3, 2026
-- [악성코드 샘플 분석 &lpar;1&rpar;](https://blog.naver.com/jword_/224497002572?fromRss=true&trackingCode=rss) - Nov 29, 2026
-- [정적 분석 및 동적 분석 툴 사용방법 정리](https://blog.naver.com/jword_/224478199773?fromRss=true&trackingCode=rss) - Nov 15, 2026<!-- BLOG-POST-LIST:END -->
+- [OSI 7계층 정의 및 장비들](https://blog.naver.com/jword_/224502880262?fromRss=true&trackingCode=rss) - Dec 3, 2026<!-- BLOG-POST-LIST:END -->
