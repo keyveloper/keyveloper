@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [AI SOC가 해결하는 문제들](https://blog.naver.com/jword_/224511606978?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [실전예시를 통해 알아보는 DevOps가 해결하는 문제들](https://blog.naver.com/jword_/224511528999?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [Snort 및 Snort Rule Signature](https://blog.naver.com/jword_/224511482055?fromRss=true&trackingCode=rss) - Dec 10, 2026
 - [악성코드가 ICMP 패킷을 내보낸다면](https://blog.naver.com/jword_/224506335554?fromRss=true&trackingCode=rss) - Dec 6, 2026
-- [악성코드 분석 방법론 정리](https://blog.naver.com/jword_/224506062914?fromRss=true&trackingCode=rss) - Dec 6, 2026
-- [[cloud] 클라우드 엔지니어 관점으로 기존 프로젝트 재해석하기](https://blog.naver.com/jword_/224504185082?fromRss=true&trackingCode=rss) - Dec 4, 2026
-- [[cloud] 클라우드 엔지니어가 해결하는 문제들](https://blog.naver.com/jword_/224504111871?fromRss=true&trackingCode=rss) - Dec 4, 2026
-- [프로토콜&lpar;1&rpar; FTP, 이메일 프로토콜, ICMP](https://blog.naver.com/jword_/224503072995?fromRss=true&trackingCode=rss) - Dec 3, 2026<!-- BLOG-POST-LIST:END -->
+- [악성코드 분석 방법론 정리](https://blog.naver.com/jword_/224506062914?fromRss=true&trackingCode=rss) - Dec 6, 2026<!-- BLOG-POST-LIST:END -->
