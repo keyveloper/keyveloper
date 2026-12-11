@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
-- [AI SOC가 해결하는 문제들](https://blog.naver.com/jword_/224511606978?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [실전예시를 통해 알아보는 DevOps가 해결하는 문제들](https://blog.naver.com/jword_/224511528999?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [Snort 및 Snort Rule Signature](https://blog.naver.com/jword_/224511482055?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [악성코드가 ICMP 패킷을 내보낸다면](https://blog.naver.com/jword_/224506335554?fromRss=true&trackingCode=rss) - Dec 6, 2026
-- [악성코드 분석 방법론 정리](https://blog.naver.com/jword_/224506062914?fromRss=true&trackingCode=rss) - Dec 6, 2026<!-- BLOG-POST-LIST:END -->
+- [Sigma Rule](https://blog.naver.com/jword_/224511724173?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [MITRE ATT &amp; CK](https://blog.naver.com/jword_/224511716731?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [웹 공격 페이로드: SQLi, XSS, Path Traversal, RCE](https://blog.naver.com/jword_/224511707206?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [보안 로그 정규화&lpar;OCSF&rpar;](https://blog.naver.com/jword_/224511673537?fromRss=true&trackingCode=rss) - Dec 10, 2026
+- [n8n 개념 및 핵심 기능 정리](https://blog.naver.com/jword_/224511653486?fromRss=true&trackingCode=rss) - Dec 10, 2026<!-- BLOG-POST-LIST:END -->
