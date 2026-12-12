@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [서버 엔지니어가 현업에서 해결하는 실질적인 문제들](https://blog.naver.com/jword_/224512967401?fromRss=true&trackingCode=rss) - Dec 11, 2026
 - [Sigma Rule](https://blog.naver.com/jword_/224511724173?fromRss=true&trackingCode=rss) - Dec 10, 2026
 - [MITRE ATT &amp; CK](https://blog.naver.com/jword_/224511716731?fromRss=true&trackingCode=rss) - Dec 10, 2026
 - [웹 공격 페이로드: SQLi, XSS, Path Traversal, RCE](https://blog.naver.com/jword_/224511707206?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [보안 로그 정규화&lpar;OCSF&rpar;](https://blog.naver.com/jword_/224511673537?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [n8n 개념 및 핵심 기능 정리](https://blog.naver.com/jword_/224511653486?fromRss=true&trackingCode=rss) - Dec 10, 2026<!-- BLOG-POST-LIST:END -->
+- [보안 로그 정규화&lpar;OCSF&rpar;](https://blog.naver.com/jword_/224511673537?fromRss=true&trackingCode=rss) - Dec 10, 2026<!-- BLOG-POST-LIST:END -->
