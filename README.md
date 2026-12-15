@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [SQL 인젝션](https://blog.naver.com/jword_/224517318035?fromRss=true&trackingCode=rss) - Dec 15, 2026
 - [Snort, Snort Rule Signature](https://blog.naver.com/jword_/224514710615?fromRss=true&trackingCode=rss) - Dec 13, 2026
 - [서버 리소스 한도 및 메모리 장애 대응 용어정리](https://blog.naver.com/jword_/224513686082?fromRss=true&trackingCode=rss) - Dec 12, 2026
 - [서버 엔지니어가 현업에서 해결하는 실질적인 문제들](https://blog.naver.com/jword_/224512967401?fromRss=true&trackingCode=rss) - Dec 11, 2026
-- [Sigma Rule](https://blog.naver.com/jword_/224511724173?fromRss=true&trackingCode=rss) - Dec 10, 2026
-- [MITRE ATT &amp; CK](https://blog.naver.com/jword_/224511716731?fromRss=true&trackingCode=rss) - Dec 10, 2026<!-- BLOG-POST-LIST:END -->
+- [Sigma Rule](https://blog.naver.com/jword_/224511724173?fromRss=true&trackingCode=rss) - Dec 10, 2026<!-- BLOG-POST-LIST:END -->
