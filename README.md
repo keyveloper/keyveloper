@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [[AI Data Enginerring] AI 데이터 엔지니어링 및 평가 파이프라인 프로젝트 목차](https://blog.naver.com/jword_/224525326595?fromRss=true&trackingCode=rss) - Dec 21, 2026
 - [[Cloud] FinOps EKS vs ECS vs Lambda](https://blog.naver.com/jword_/224522167521?fromRss=true&trackingCode=rss) - Dec 18, 2026
 - [[Cloud] 클라우드 엔지니어링 1](https://blog.naver.com/jword_/224520651109?fromRss=true&trackingCode=rss) - Dec 17, 2026
 - [SQL 인젝션](https://blog.naver.com/jword_/224517318035?fromRss=true&trackingCode=rss) - Dec 15, 2026
-- [Snort, Snort Rule Signature](https://blog.naver.com/jword_/224514710615?fromRss=true&trackingCode=rss) - Dec 13, 2026
-- [서버 리소스 한도 및 메모리 장애 대응 용어정리](https://blog.naver.com/jword_/224513686082?fromRss=true&trackingCode=rss) - Dec 12, 2026<!-- BLOG-POST-LIST:END -->
+- [Snort, Snort Rule Signature](https://blog.naver.com/jword_/224514710615?fromRss=true&trackingCode=rss) - Dec 13, 2026<!-- BLOG-POST-LIST:END -->
