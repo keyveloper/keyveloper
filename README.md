@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
-- [[AI Data Enginerring] AI 데이터 엔지니어링 및 평가 파이프라인 프로젝트 목차](https://blog.naver.com/jword_/224525326595?fromRss=true&trackingCode=rss) - Dec 21, 2026
-- [[Cloud] FinOps EKS vs ECS vs Lambda](https://blog.naver.com/jword_/224522167521?fromRss=true&trackingCode=rss) - Dec 18, 2026
-- [[Cloud] 클라우드 엔지니어링 1](https://blog.naver.com/jword_/224520651109?fromRss=true&trackingCode=rss) - Dec 17, 2026
-- [SQL 인젝션](https://blog.naver.com/jword_/224517318035?fromRss=true&trackingCode=rss) - Dec 15, 2026
-- [Snort, Snort Rule Signature](https://blog.naver.com/jword_/224514710615?fromRss=true&trackingCode=rss) - Dec 13, 2026<!-- BLOG-POST-LIST:END -->
+- [[AI Data Engineering] MinHash, LSH, SimHASH](https://blog.naver.com/jword_/224530590626?fromRss=true&trackingCode=rss) - Dec 25, 2026
+- [[AI Data Engineering] Annotation Rubic](https://blog.naver.com/jword_/224530580312?fromRss=true&trackingCode=rss) - Dec 25, 2026
+- [[AI Data Engineering] 엣지 케이스 설계 기법](https://blog.naver.com/jword_/224530556965?fromRss=true&trackingCode=rss) - Dec 25, 2026
+- [[AI Data Engineering] 도메인 통합 온톨로지](https://blog.naver.com/jword_/224530507511?fromRss=true&trackingCode=rss) - Dec 25, 2026
+- [[AI Data Engineering] Data-Centric AI](https://blog.naver.com/jword_/224530489477?fromRss=true&trackingCode=rss) - Dec 25, 2026<!-- BLOG-POST-LIST:END -->
