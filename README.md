@@ -22,7 +22,7 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
-- [[AI Business] 커리큘럼](https://blog.naver.com/jword_/224531450722?fromRss=true&trackingCode=rss) - Dec 26, 2026
+- [[보안관제 프로젝트] Snort 환경 구성](https://blog.naver.com/jword_/224532882888?fromRss=true&trackingCode=rss) - Dec 27, 2026
 - [[AI Data Engineering] MinHash, LSH, SimHASH](https://blog.naver.com/jword_/224530590626?fromRss=true&trackingCode=rss) - Dec 25, 2026
 - [[AI Data Engineering] Annotation Rubic](https://blog.naver.com/jword_/224530580312?fromRss=true&trackingCode=rss) - Dec 25, 2026
 - [[AI Data Engineering] 엣지 케이스 설계 기법](https://blog.naver.com/jword_/224530556965?fromRss=true&trackingCode=rss) - Dec 25, 2026
