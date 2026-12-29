@@ -22,8 +22,8 @@ Fullstack(Web, Android) Developer & Cloud Engineer
 
 <!-- 아래 두 줄 사이는 GitHub Actions가 자동으로 채웁니다. 직접 고치지 마세요 -->
 <!-- BLOG-POST-LIST:START -->
+- [[2D 게임 개발] 델타 타임](https://blog.naver.com/jword_/224534971859?fromRss=true&trackingCode=rss) - Dec 29, 2026
 - [[2D 게임 개발] FPS](https://blog.naver.com/jword_/224534530788?fromRss=true&trackingCode=rss) - Dec 28, 2026
 - [[2D 게임 개발]  게임 루프](https://blog.naver.com/jword_/224534504354?fromRss=true&trackingCode=rss) - Dec 28, 2026
 - [[2D 게임 개발] 커리큘럼 정리](https://blog.naver.com/jword_/224534447267?fromRss=true&trackingCode=rss) - Dec 28, 2026
-- [[보안관제 프로젝트] Snort 환경 구성](https://blog.naver.com/jword_/224532882888?fromRss=true&trackingCode=rss) - Dec 27, 2026
-- [[AI Data Engineering] MinHash, LSH, SimHASH](https://blog.naver.com/jword_/224530590626?fromRss=true&trackingCode=rss) - Dec 25, 2026<!-- BLOG-POST-LIST:END -->
+- [[보안관제 프로젝트] Snort 환경 구성](https://blog.naver.com/jword_/224532882888?fromRss=true&trackingCode=rss) - Dec 27, 2026<!-- BLOG-POST-LIST:END -->
